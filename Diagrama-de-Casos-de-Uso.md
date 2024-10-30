@@ -1,0 +1,1 @@
+![](https://github.com/lihviaa/AraGraph/blob/main/assets/wiki_images/CasosDeUso.png)
